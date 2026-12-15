@@ -1,7 +1,6 @@
 <map id="com.teragrep.cfe18.DatabaseExceptionHandler.handleSQLException" name="com.teragrep.cfe18.DatabaseExceptionHandler.handleSQLException">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,37,279,77"/>
-<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1MariaDBErrorResolver.html#ab65d8b69ae2cd041c0a76d5eb20743ff" title=" " alt="" coords="327,5,517,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="278,39,313,35,313,40,279,44"/>
-<area shape="rect" id="Node000003" href="$enumcom_1_1teragrep_1_1cfe18_1_1MariaDBError.html#a83f16957b2aa605612ca3a64c989175e" title=" " alt="" coords="327,69,517,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="279,70,313,74,313,80,278,76"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,278,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="89,28,87,19,96,10,114,5,142,3,171,5,191,14,185,14,170,10,141,8,115,10,99,15,92,21,94,30"/>
+<area shape="rect" id="Node000002" href="$enumcom_1_1teragrep_1_1cfe18_1_1MariaDBError.html#a83f16957b2aa605612ca3a64c989175e" title=" " alt="" coords="326,29,515,74"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="278,49,313,52,307,52,278,54"/>
 </map>

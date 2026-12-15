@@ -1,0 +1,18 @@
+<map id="com.teragrep.cfe18.handlers.entities.CaptureFile.setFileProcessingTypeId" name="com.teragrep.cfe18.handlers.entities.CaptureFile.setFileProcessingTypeId">
+<area shape="rect" id="Node000001" title=" " alt="" coords="343,256,608,301"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1FileProcessingTypeControllerTest.html#aeae5e557c47ca74f0d7725f57045dbcb" title=" " alt="" coords="22,29,278,91"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="445,245,381,175,339,137,293,105,273,94,272,89,296,101,343,133,385,171,450,244"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1CaptureFileControllerTest.html#ac2e312a17ef0ab08a37625f67386d592" title=" " alt="" coords="14,139,286,200"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="399,252,294,215,260,203,259,198,296,210,404,250"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1CaptureFileControllerTest.html#a4d3ce1f724a165e4c36280a9662fe8ec" title=" " alt="" coords="24,248,276,310"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="325,280,277,281,275,276,330,278"/>
+<area shape="rect" id="Node000005" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1CaptureFileControllerTest.html#ae07ca7cc7ed405177f4f12be6c14343b" title=" " alt="" coords="24,357,276,419"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="390,308,245,359,243,354,394,305"/>
+<area shape="rect" id="Node000006" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1CaptureGroupMembersControllerTest.html#a3ae96b0b0edeeea623c655d7d79d35dc" title=" " alt="" coords="5,467,295,528"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="443,311,377,373,296,433,230,468,228,464,293,429,374,369,438,313"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="202,17,183,11,150,8,122,10,103,15,93,21,92,30,87,29,89,19,100,10,121,5,150,3,184,6,207,14"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="202,126,183,120,150,117,122,119,103,124,93,131,92,139,87,138,89,128,100,119,121,114,150,112,184,115,207,124"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="202,235,183,229,150,227,122,229,103,233,93,240,92,248,87,247,89,237,100,229,121,223,150,221,184,224,207,233"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="202,344,183,339,150,336,122,338,103,343,93,349,92,358,87,356,89,347,100,338,121,333,150,331,184,334,207,343"/>
+<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="202,453,183,448,150,445,122,447,103,452,93,459,92,468,87,465,89,456,100,447,121,442,150,440,184,443,207,453"/>
+</map>

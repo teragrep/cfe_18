@@ -1,5 +1,7 @@
 <map id="src/main/java/com/teragrep/cfe18/requestfilter/Classification.java" name="src/main/java/com/teragrep/cfe18/requestfilter/Classification.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,273,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="75,93,204,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,46,142,79,137,79,137,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="33,5,300,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,134,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,49,98,90,95,86,139,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="157,98,374,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="194,48,241,88,235,88,192,53"/>
 </map>

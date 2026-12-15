@@ -1,5 +1,9 @@
 <map id="src/main/java/com/teragrep/cfe18/FlowMapper.java" name="src/main/java/com/teragrep/cfe18/FlowMapper.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="53,5,255,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,303,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,46,157,79,151,79,151,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="335,5,535,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,106,302,134"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="370,50,209,104,208,99,365,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="326,98,544,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="437,48,437,84,433,81,433,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="568,106,670,134"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="480,48,581,99,576,99,478,53"/>
 </map>

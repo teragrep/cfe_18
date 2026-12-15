@@ -1,0 +1,9 @@
+<map id="com.teragrep.cfe18.handlers.entities.Sink.setId" name="com.teragrep.cfe18.handlers.entities.Sink.setId">
+<area shape="rect" id="Node000001" title=" " alt="" coords="310,88,575,133"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1SinkControllerTest.html#a8ac9f974f22076df555bedd7e6f7f404" title=" " alt="" coords="19,29,248,91"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="292,87,248,82,248,76,297,86"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1SinkControllerTest.html#a2602ea2148af6cd5e2bdb223933b7a5d" title=" " alt="" coords="5,139,262,184"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="292,136,262,143,262,138,297,135"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="182,16,165,11,133,8,107,10,89,15,80,21,79,30,74,28,75,19,86,10,106,5,134,3,166,5,187,15"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="183,124,166,120,133,118,104,120,86,125,79,131,81,139,75,138,74,129,84,120,103,114,134,113,167,115,188,124"/>
+</map>

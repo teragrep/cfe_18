@@ -1,5 +1,5 @@
 <map id="com.teragrep.cfe18.handlers.SinkController" name="com.teragrep.cfe18.handlers.SinkController">
-<area shape="rect" id="Node000001" title=" " alt="" coords="14,93,227,133"/>
-<area shape="rect" id="Node000002" href="$interfacecom_1_1teragrep_1_1cfe18_1_1SinkMapper.html" title=" " alt="" coords="5,5,236,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,44,123,93,118,93,118,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="14,106,226,151"/>
+<area shape="rect" id="Node000002" href="$interfacecom_1_1teragrep_1_1cfe18_1_1SinkMapper.html" title=" " alt="" coords="5,5,235,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,47,123,106,117,105,118,51"/>
 </map>

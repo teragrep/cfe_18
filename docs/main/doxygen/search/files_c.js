@@ -11,7 +11,7 @@ var searchData=
   ['procedurehostmetafiletest_2ejava_8',['ProcedureHostMetaFileTest.java',['../ProcedureHostMetaFileTest_8java.html',1,'']]],
   ['procedureprocessingtypedatatest_2ejava_9',['ProcedureProcessingTypeDataTest.java',['../ProcedureProcessingTypeDataTest_8java.html',1,'']]],
   ['procedureprocessingtypetest_2ejava_10',['ProcedureProcessingTypeTest.java',['../ProcedureProcessingTypeTest_8java.html',1,'']]],
-  ['proceduresinktest_2ejava_11',['proceduresinktest.java',['../procedureTests_2ProcedureSinkTest_8java.html',1,'(Global Namespace)'],['../testData_2ProcedureSinkTest_8java.html',1,'(Global Namespace)']]],
+  ['proceduresinktest_2ejava_11',['ProcedureSinkTest.java',['../procedureTests_2ProcedureSinkTest_8java.html',1,'(Global Namespace)'],['../testData_2ProcedureSinkTest_8java.html',1,'(Global Namespace)']]],
   ['procedurestoragedatatest_2ejava_12',['ProcedureStorageDataTest.java',['../ProcedureStorageDataTest_8java.html',1,'']]],
   ['procedurestoragetest_2ejava_13',['ProcedureStorageTest.java',['../ProcedureStorageTest_8java.html',1,'']]],
   ['proxiedconnectioninfo_2ejava_14',['ProxiedConnectionInfo.java',['../ProxiedConnectionInfo_8java.html',1,'']]]

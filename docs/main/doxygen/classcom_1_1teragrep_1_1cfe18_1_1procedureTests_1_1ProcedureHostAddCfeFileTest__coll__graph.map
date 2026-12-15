@@ -1,7 +1,7 @@
 <map id="com.teragrep.cfe18.procedureTests.ProcedureHostAddCfeFileTest" name="com.teragrep.cfe18.procedureTests.ProcedureHostAddCfeFileTest">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,167,256,207"/>
-<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1procedureTests_1_1DBUnitbase.html" title=" " alt="" coords="21,79,240,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,133,133,166,128,166,128,133"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="81,5,180,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="133,44,133,79,128,79,128,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,174,255,218"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1procedureTests_1_1DBUnitbase.html" title=" " alt="" coords="21,81,239,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,139,132,175,128,172,128,143"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="81,5,179,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="131,46,133,81,127,80,129,51"/>
 </map>

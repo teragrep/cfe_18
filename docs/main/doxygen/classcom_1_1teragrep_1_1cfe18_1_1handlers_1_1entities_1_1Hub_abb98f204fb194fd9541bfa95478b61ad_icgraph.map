@@ -1,0 +1,9 @@
+<map id="com.teragrep.cfe18.handlers.entities.Hub.setHub_id" name="com.teragrep.cfe18.handlers.entities.Hub.setHub_id">
+<area shape="rect" id="Node000001" title=" " alt="" coords="330,76,595,121"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1HubControllerTest.html#afaf2838e16e6b9e0775eb99e8832fe09" title=" " alt="" coords="5,29,282,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="311,77,282,75,282,69,317,76"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1HubControllerTest.html#a66009de2879c3f57e63287476dba7f19" title=" " alt="" coords="17,123,270,167"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="312,120,270,129,269,124,317,120"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="194,15,177,10,143,8,113,10,94,15,87,21,89,29,84,28,82,19,92,10,113,5,144,3,178,5,200,13"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="194,108,177,104,143,101,113,103,94,108,87,114,89,123,84,121,82,112,92,103,113,98,144,96,178,98,200,107"/>
+</map>

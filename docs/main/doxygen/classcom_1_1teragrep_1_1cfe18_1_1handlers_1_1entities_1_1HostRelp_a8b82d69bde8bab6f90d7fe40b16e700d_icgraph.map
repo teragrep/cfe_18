@@ -1,0 +1,22 @@
+<map id="com.teragrep.cfe18.handlers.entities.HostRelp.setFqHost" name="com.teragrep.cfe18.handlers.entities.HostRelp.setFqHost">
+<area shape="rect" id="Node000001" title=" " alt="" coords="672,275,937,320"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1TestApiClient.html#a423b9ca7d8d2865e7ce9742ba1ca3922" title=" " alt="" coords="352,80,596,125"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="773,264,709,201,667,168,623,140,596,128,596,123,625,135,671,163,712,197,778,264"/>
+<area shape="rect" id="Node000005" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1GXGControllerTest.html#a33387178541356905a1765c9a933ec6a" title=" " alt="" coords="324,174,624,218"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="731,269,623,233,582,222,581,216,625,228,736,269"/>
+<area shape="rect" id="Node000006" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1HostRelpControllerTest.html#aecf7453d9a96eec3ccfb30a813eb09a7" title=" " alt="" coords="356,267,592,328"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="654,298,593,300,592,295,659,297"/>
+<area shape="rect" id="Node000007" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1HostRelpControllerTest.html#a8bda4d52b8ba17e514654a652e5c5ca7" title=" " alt="" coords="356,376,592,438"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="723,324,570,378,569,373,718,326"/>
+<area shape="rect" id="Node000008" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1HostRelpControllerTest.html#ad113b6910c3a41d3e213a56dd781ecd1" title=" " alt="" coords="356,485,592,547"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="772,330,706,392,625,452,557,487,556,482,623,447,703,388,767,332"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1HostDefinitionControllerTest.html#a37dc9172d43ce43a2f2af45723a96533" title=" " alt="" coords="5,29,276,91"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="334,87,277,80,275,75,339,84"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1TagTriggerControllerTest.html#a4de673f8ee99ef5accbf0fdb3cfcacb5" title=" " alt="" coords="19,115,262,176"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="334,122,264,132,261,128,339,119"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="194,17,175,11,140,8,111,10,92,15,82,21,81,30,76,29,78,19,90,10,111,5,141,3,176,6,198,14"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="527,159,508,155,474,152,443,154,423,159,415,165,417,174,412,173,410,164,420,155,442,149,474,147,509,150,532,158"/>
+<area shape="poly" id="edge8_Node000006_Node000006" title=" " alt="" coords="526,253,508,248,474,245,445,247,426,252,416,259,415,268,410,265,412,256,423,247,444,242,474,240,509,243,532,253"/>
+<area shape="poly" id="edge10_Node000007_Node000007" title=" " alt="" coords="526,362,508,357,474,355,445,357,426,361,416,368,414,377,410,374,412,365,423,357,444,351,474,349,509,352,532,362"/>
+<area shape="poly" id="edge12_Node000008_Node000008" title=" " alt="" coords="526,471,508,467,474,464,445,466,426,471,416,477,414,487,410,483,412,475,423,466,444,461,474,459,509,462,532,472"/>
+</map>

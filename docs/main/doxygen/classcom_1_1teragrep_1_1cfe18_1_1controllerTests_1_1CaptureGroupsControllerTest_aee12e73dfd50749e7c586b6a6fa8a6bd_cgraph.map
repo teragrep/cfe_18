@@ -1,0 +1,12 @@
+<map id="com.teragrep.cfe18.controllerTests.CaptureGroupsControllerTest.testSelectCaptureGroup" name="com.teragrep.cfe18.controllerTests.CaptureGroupsControllerTest.testSelectCaptureGroup">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,101,280,162"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="80,100,82,90,94,82,114,76,143,74,176,77,199,86,193,88,175,82,142,79,115,81,96,86,87,93,85,101"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1CaptureGroups.html#a0c64a96272bea7092dbc1e71328b48a5" title=" " alt="" coords="328,5,599,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,98,327,60,356,54,351,56,328,65,223,103"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1CaptureGroups.html#ac32f0ae9f12645806e33a3a549c7b19f" title=" " alt="" coords="331,75,596,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="279,114,317,112,312,114,281,119"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1CaptureGroups.html#a69a65f22445246195f07cc6ea0093975" title=" " alt="" coords="331,144,596,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="280,144,317,150,312,151,280,149"/>
+<area shape="rect" id="Node000005" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1CaptureGroups.html#ab03f7fa0941bd8afcbaf615cda59832d" title=" " alt="" coords="331,213,596,258"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="222,160,328,198,356,209,350,209,327,204,221,166"/>
+</map>

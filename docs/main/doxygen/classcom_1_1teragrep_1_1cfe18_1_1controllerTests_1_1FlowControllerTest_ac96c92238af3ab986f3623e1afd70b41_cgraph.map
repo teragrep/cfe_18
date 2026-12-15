@@ -1,0 +1,8 @@
+<map id="com.teragrep.cfe18.controllerTests.FlowControllerTest.testGetFlow" name="com.teragrep.cfe18.controllerTests.FlowControllerTest.testGetFlow">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,40,268,85"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="78,39,76,30,86,21,106,15,137,13,170,16,191,24,186,25,169,21,136,19,107,21,89,25,81,31,83,40"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Flow.html#abbd1bc8e1b0f4c576a87d96ab393dbd1" title=" " alt="" coords="316,5,581,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="268,45,303,44,298,45,269,50"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Flow.html#a03cd2f6d240a1767d5e6f439ad9a9be8" title=" " alt="" coords="316,75,581,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="268,74,303,80,298,81,268,80"/>
+</map>

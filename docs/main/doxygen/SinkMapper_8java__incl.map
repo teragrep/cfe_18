@@ -1,5 +1,9 @@
 <map id="src/main/java/com/teragrep/cfe18/SinkMapper.java" name="src/main/java/com/teragrep/cfe18/SinkMapper.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="52,5,253,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,300,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,46,155,79,150,79,150,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="332,5,532,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,106,299,134"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="368,50,208,104,207,99,362,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="323,98,541,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="434,48,434,84,430,81,430,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="565,106,667,134"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="477,48,579,99,573,99,475,53"/>
 </map>

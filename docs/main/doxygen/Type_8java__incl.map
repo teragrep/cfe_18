@@ -1,5 +1,7 @@
 <map id="src/main/java/com/teragrep/cfe18/requestfilter/Type.java" name="src/main/java/com/teragrep/cfe18/requestfilter/Type.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,216,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="46,93,175,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,46,113,79,108,79,108,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="62,5,272,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,134,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,49,98,90,95,86,139,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="157,98,374,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="194,48,241,88,235,88,192,53"/>
 </map>

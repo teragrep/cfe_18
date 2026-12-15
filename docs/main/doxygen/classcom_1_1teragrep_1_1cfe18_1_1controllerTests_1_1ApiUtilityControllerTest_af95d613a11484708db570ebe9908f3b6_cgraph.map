@@ -1,7 +1,13 @@
 <map id="com.teragrep.cfe18.controllerTests.ApiUtilityControllerTest.testVersionCanBeFetched" name="com.teragrep.cfe18.controllerTests.ApiUtilityControllerTest.testVersionCanBeFetched">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,30,244,85"/>
-<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1TestApiClient.html#a813310af33cc1f237d79eb22603aaca9" title=" " alt="" coords="292,5,512,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="244,41,278,37,279,42,244,46"/>
-<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1TestApiClient.html#a9a28c3ecb7b02eee1e6c5bbb10893cc3" title=" " alt="" coords="294,69,510,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="244,68,281,73,280,78,244,74"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,97,244,158"/>
+<area shape="poly" id="edge6_Node000001_Node000001" title=" " alt="" coords="66,96,68,86,79,78,97,72,125,70,156,73,177,82,172,84,155,78,124,75,98,77,81,82,72,89,71,97"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1TestApiClient.html#a813310af33cc1f237d79eb22603aaca9" title=" " alt="" coords="315,5,534,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,94,291,60,318,54,313,56,293,65,201,99"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1TestApiClient.html#a9a28c3ecb7b02eee1e6c5bbb10893cc3" title=" " alt="" coords="317,75,532,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="244,113,304,109,299,110,245,118"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Flow.html#a03cd2f6d240a1767d5e6f439ad9a9be8" title=" " alt="" coords="605,105,870,150"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="244,128,292,129,557,129,592,131,587,131,557,134,292,134,244,134"/>
+<area shape="rect" id="Node000005" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Flow.html#abbd1bc8e1b0f4c576a87d96ab393dbd1" title=" " alt="" coords="292,195,557,239"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="231,157,335,189,330,190,230,162"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="532,105,592,113,587,113,533,110"/>
 </map>

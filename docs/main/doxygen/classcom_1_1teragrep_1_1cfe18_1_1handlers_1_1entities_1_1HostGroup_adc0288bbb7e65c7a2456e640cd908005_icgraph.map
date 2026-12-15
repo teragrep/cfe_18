@@ -1,0 +1,16 @@
+<map id="com.teragrep.cfe18.handlers.entities.HostGroup.setHost_id" name="com.teragrep.cfe18.handlers.entities.HostGroup.setHost_id">
+<area shape="rect" id="Node000001" title=" " alt="" coords="645,158,910,202"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1TestApiClient.html#a5a045f8b4708f0a871bc5b8f254e3b65" title=" " alt="" coords="320,14,574,58"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="731,148,669,110,596,73,564,62,563,56,598,68,672,106,736,149"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1GXGControllerTest.html#a33387178541356905a1765c9a933ec6a" title=" " alt="" coords="297,107,597,152"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="627,158,597,155,597,150,633,157"/>
+<area shape="rect" id="Node000005" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1GXGControllerTest.html#a7190cd8960d1cc1a33a9eb4818dc9774" title=" " alt="" coords="316,200,578,262"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="627,203,578,213,577,208,632,202"/>
+<area shape="rect" id="Node000006" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1GXGControllerTest.html#a3317708b9cf09a931ba63f52d2d3f726" title=" " alt="" coords="316,309,578,371"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="723,210,598,276,521,311,520,306,596,271,718,211"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1TagTriggerControllerTest.html#a4de673f8ee99ef5accbf0fdb3cfcacb5" title=" " alt="" coords="5,5,249,67"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="303,38,250,39,248,34,307,35"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="498,92,480,88,447,86,417,88,398,93,390,99,392,108,387,106,385,97,395,88,416,82,447,81,481,83,503,92"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="497,186,480,181,447,179,419,181,400,185,391,192,390,201,385,198,387,189,398,181,418,175,447,173,481,176,503,186"/>
+<area shape="poly" id="edge8_Node000006_Node000006" title=" " alt="" coords="497,295,480,291,447,288,419,290,400,295,391,301,389,311,385,307,387,299,398,290,418,285,447,283,481,286,503,296"/>
+</map>

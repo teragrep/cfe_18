@@ -1,5 +1,8 @@
 <map id="com.teragrep.cfe18.controllerTests.ApiUtilityControllerTest.testVersionIsNumber" name="com.teragrep.cfe18.controllerTests.ApiUtilityControllerTest.testVersionIsNumber">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,244,60"/>
-<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1TestApiClient.html#a9a28c3ecb7b02eee1e6c5bbb10893cc3" title=" " alt="" coords="292,13,508,53"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="244,30,278,30,278,35,244,35"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,244,91"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="71,28,72,19,82,10,100,5,125,3,153,5,172,15,167,15,152,11,124,8,101,10,85,15,77,21,76,30"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1controllerTests_1_1TestApiClient.html#a9a28c3ecb7b02eee1e6c5bbb10893cc3" title=" " alt="" coords="292,38,507,82"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="244,58,278,60,273,60,244,63"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Flow.html#a03cd2f6d240a1767d5e6f439ad9a9be8" title=" " alt="" coords="555,38,820,82"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="507,58,542,60,537,60,508,63"/>
 </map>

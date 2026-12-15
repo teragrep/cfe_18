@@ -1,5 +1,9 @@
 <map id="src/main/java/com/teragrep/cfe18/requestfilter/Timestamp.java" name="src/main/java/com/teragrep/cfe18/requestfilter/Timestamp.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,260,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="68,93,197,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,46,135,79,130,79,130,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="138,5,393,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,134,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,51,116,94,114,89,211,50"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="157,98,374,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="267,48,268,84,263,81,264,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="398,98,530,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="319,48,421,92,416,92,318,53"/>
 </map>

@@ -1,5 +1,9 @@
 <map id="src/main/java/com/teragrep/cfe18/HubMapper.java" name="src/main/java/com/teragrep/cfe18/HubMapper.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="51,5,252,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,297,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="154,46,154,79,149,79,149,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="330,5,530,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,106,297,134"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="366,50,207,104,205,99,360,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="320,98,539,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="431,48,432,84,428,81,428,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="563,106,664,134"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="474,48,576,99,571,99,473,53"/>
 </map>

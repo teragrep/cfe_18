@@ -1,5 +1,29 @@
 <map id="src/test/java/com/teragrep/cfe18/procedureTests/DBUnitbase.java" name="src/test/java/com/teragrep/cfe18/procedureTests/DBUnitbase.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,283,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="59,93,229,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,46,147,79,141,79,141,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="1313,5,1589,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,106,174,134"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1309,29,1095,36,814,46,501,67,341,82,186,101,157,105,156,100,185,95,341,77,500,62,814,41,1095,30,1315,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="198,98,395,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1310,33,911,55,663,74,411,100,410,95,663,68,911,50,1315,33"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="420,98,637,143"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1310,37,1013,62,835,79,653,100,652,95,834,74,1013,57,1315,37"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="661,98,878,143"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1315,44,1119,70,894,100,893,95,1118,65,1310,44"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="903,106,1103,134"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1346,50,1084,105,1083,100,1341,51"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="1128,98,1326,143"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1400,50,1295,94,1294,89,1395,51"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="1351,98,1551,143"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1453,48,1453,84,1449,81,1449,52"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="1574,98,1794,143"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1507,48,1617,92,1611,92,1506,53"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="1817,106,2034,134"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="1565,48,1844,103,1839,103,1564,53"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="2057,106,2188,134"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="1589,36,1805,59,1926,75,2046,95,2067,102,2062,102,2045,101,1926,80,1804,64,1589,42"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="2212,106,2348,134"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="1590,32,1873,53,2037,71,2201,95,2223,102,2218,102,2200,101,2037,76,1872,58,1589,38"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="2372,106,2522,134"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1590,30,1747,37,1941,49,2151,68,2361,95,2387,103,2382,102,2360,101,2150,73,1940,54,1747,42,1590,35"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="2546,106,2719,134"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="1589,29,1777,35,2013,47,2273,66,2534,95,2566,103,2560,103,2533,101,2273,71,2012,52,1777,40,1590,34"/>
 </map>

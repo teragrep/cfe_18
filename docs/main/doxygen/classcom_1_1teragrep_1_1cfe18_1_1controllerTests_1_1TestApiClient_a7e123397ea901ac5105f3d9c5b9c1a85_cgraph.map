@@ -1,0 +1,9 @@
+<map id="com.teragrep.cfe18.controllerTests.TestApiClient.insertCaptureGroup" name="com.teragrep.cfe18.controllerTests.TestApiClient.insertCaptureGroup">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,75,280,119"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1CaptureGroups.html#a0c64a96272bea7092dbc1e71328b48a5" title=" " alt="" coords="328,5,599,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="249,71,344,53,340,55,250,77"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1CaptureGroups.html#ac32f0ae9f12645806e33a3a549c7b19f" title=" " alt="" coords="331,75,596,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="280,94,317,97,312,97,280,100"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1CaptureGroups.html#a69a65f22445246195f07cc6ea0093975" title=" " alt="" coords="331,144,596,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="250,117,345,140,339,141,249,123"/>
+</map>

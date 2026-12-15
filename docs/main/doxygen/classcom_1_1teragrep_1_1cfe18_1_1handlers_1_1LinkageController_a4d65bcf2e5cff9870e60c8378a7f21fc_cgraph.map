@@ -1,0 +1,11 @@
+<map id="com.teragrep.cfe18.handlers.LinkageController.newLinkage" name="com.teragrep.cfe18.handlers.LinkageController.newLinkage">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,75,221,119"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="59,74,57,64,66,55,85,50,113,48,144,50,164,58,159,60,143,56,113,53,86,55,69,60,62,66,64,74"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Linkage.html#ae31339202930e4d1fa8279c7a06cedf0" title=" " alt="" coords="269,5,534,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,71,293,53,288,55,210,77"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Linkage.html#ac0515ed71532434ce4089364b4278eae" title=" " alt="" coords="269,75,534,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="221,94,256,96,250,98,222,100"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Linkage.html#a618a5a9b9324e90bf6cb192c968a04a9" title=" " alt="" coords="269,168,534,213"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="185,117,318,162,313,164,184,123"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="347,166,345,158,355,149,373,143,401,141,432,144,452,153,447,152,431,149,401,147,374,149,357,153,350,159,352,169"/>
+</map>

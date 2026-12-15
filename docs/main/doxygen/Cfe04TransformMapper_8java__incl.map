@@ -1,5 +1,9 @@
 <map id="src/main/java/com/teragrep/cfe18/Cfe04TransformMapper.java" name="src/main/java/com/teragrep/cfe18/Cfe04TransformMapper.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="14,5,263,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,272,133"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,46,141,79,136,79,136,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="279,5,528,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,271,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="342,50,216,95,215,90,337,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="294,98,512,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="405,48,405,84,401,81,402,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="537,106,638,134"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="448,48,550,99,545,99,447,53"/>
 </map>

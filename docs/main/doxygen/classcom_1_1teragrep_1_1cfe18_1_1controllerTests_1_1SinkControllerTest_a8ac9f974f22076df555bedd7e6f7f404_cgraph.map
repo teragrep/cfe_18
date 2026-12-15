@@ -1,0 +1,14 @@
+<map id="com.teragrep.cfe18.controllerTests.SinkControllerTest.testGetAllSinks" name="com.teragrep.cfe18.controllerTests.SinkControllerTest.testGetAllSinks">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,136,234,197"/>
+<area shape="poly" id="edge6_Node000001_Node000001" title=" " alt="" coords="62,135,64,125,74,116,93,111,120,109,151,112,171,121,166,123,150,117,119,114,94,116,77,121,68,127,67,136"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Sink.html#aa981b54d53d89e9fbc801332882cac5b" title=" " alt="" coords="282,5,547,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,133,215,95,281,60,300,54,296,57,283,65,218,100,163,137"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Sink.html#a97b98399a284f4aaf14e384c15d5af5b" title=" " alt="" coords="282,75,547,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="233,137,304,122,300,125,235,142"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Sink.html#a5e2d19a45d87a53b0670e5e782d77e46" title=" " alt="" coords="282,144,547,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="234,164,269,165,264,167,235,169"/>
+<area shape="rect" id="Node000005" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Sink.html#a08c7f6a152108101e4379f37c3f67495" title=" " alt="" coords="282,213,547,258"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="234,191,304,209,299,210,234,196"/>
+<area shape="rect" id="Node000006" href="$classcom_1_1teragrep_1_1cfe18_1_1handlers_1_1entities_1_1Sink.html#a41c8dd2012b95bf22ebb90d2212f4f09" title=" " alt="" coords="282,283,547,327"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="162,195,218,233,283,268,301,277,296,277,281,273,215,238,161,200"/>
+</map>
