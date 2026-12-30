@@ -59,7 +59,7 @@ public interface CaptureMetaMapper {
 
      List<CaptureMeta> getCaptureMeta(int capture_id,Integer version);
 
-     List<CaptureMeta> getAllCaptureMetas(Integer version);
+     List<CaptureMeta> getAllCaptureMetas(Integer version,Integer pageSize, Integer lastId);
 
      CaptureMeta deleteCaptureMeta(int capture_id);
 

@@ -28,7 +28,7 @@
     <!-- get All Capture Metas -->
     <select id="getAllCaptureMetas" resultMap="captureMetas" statementType="CALLABLE">
         {CALL
-        cfe_18.retrieve_capture_metas(#{param1})}
+        cfe_18.retrieve_capture_metas(#{param1},#{param2},#{param3})}
     </select>
     <resultMap id="captureMetas" type="com.teragrep.cfe18.handlers.entities.CaptureMeta">
         <result property="capture_id" column="capture_id"/>

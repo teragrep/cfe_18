@@ -390,6 +390,146 @@ public class CaptureMetaControllerTest extends TestSpringBootInformation{
 
     @Test
     @Order(6)
+    public void testGetAllWithPaginationIndexOnePageOne() {
+        // insert another relp type capture to not be shown
+        CaptureRelp captureRelp = new CaptureRelp();
+        captureRelp.setTag("relpTag2");
+        captureRelp.setRetention_time("P30D");
+        captureRelp.setCategory("audit");
+        captureRelp.setApplication("relp2");
+        captureRelp.setIndex("audit_relp2");
+        captureRelp.setSource_type("relpsource2");
+        captureRelp.setProtocol("prot");
+        captureRelp.setFlow("capFlow");
+
+        String jsonFile = gson.toJson(captureRelp);
+
+        // forms the json to requestEntity
+        StringEntity requestEntity3 = new StringEntity(
+                String.valueOf(jsonFile),
+                ContentType.APPLICATION_JSON);
+
+        // Creates the request
+        HttpPut request3 = new HttpPut("http://localhost:" + port + "/capture/relp");
+        // set requestEntity to the put request
+        request3.setEntity(requestEntity3);
+        // Header
+        request3.setHeader("Authorization", "Bearer " + readWriteToken);
+
+        Assertions.assertDoesNotThrow(() -> {HttpClientBuilder.create().build().execute(request3); });
+
+        // add another capture meta for capture
+        CaptureMeta captureMeta = new CaptureMeta();
+        captureMeta.setCapture_id(2);
+        captureMeta.setCapture_meta_key("relpKey1");
+        captureMeta.setCapture_meta_value("relpValue3");
+
+        String jsonFileApplication = gson.toJson(captureMeta);
+
+        // forms the json to requestEntity
+        StringEntity requestEntity4 = new StringEntity(
+                String.valueOf(jsonFileApplication),
+                ContentType.APPLICATION_JSON);
+
+        // Creates the request
+        HttpPut request4 = new HttpPut("http://localhost:" + port + "/capture/meta/");
+        // set requestEntity to the put request
+        request4.setEntity(requestEntity4);
+        // Header
+        request4.setHeader("Authorization", "Bearer " + readWriteToken);
+
+        // Execute inserting another capture meta
+        Assertions.assertDoesNotThrow(() -> {HttpClientBuilder.create().build().execute(request4);});
+
+        // Creating a list of existing capture metas
+        ArrayList<CaptureMeta> expected = new ArrayList<>();
+
+        expected.add(captureMeta);
+
+        String json = gson.toJson(expected);
+        // Fetching all capture metas
+        HttpGet requestGet = new HttpGet("http://localhost:" + port + "/capture/meta?lastId=1&pageSize=1" );
+
+        requestGet.setHeader("Authorization", "Bearer " + readWriteToken);
+
+        HttpResponse responseGet = Assertions.assertDoesNotThrow(() ->  HttpClientBuilder.create().build().execute(requestGet));
+
+        HttpEntity entityGet = responseGet.getEntity();
+
+        String responseStringGet = Assertions.assertDoesNotThrow(() ->  EntityUtils.toString(entityGet, "UTF-8"));
+
+        // Assertions
+        assertThat(
+                responseGet.getStatusLine().getStatusCode(),
+                equalTo(HttpStatus.SC_OK));
+        assertEquals(json, responseStringGet);
+    }
+
+    @Test
+    @Order(7)
+    public void testGetAllWithPaginationRollAll(){
+        ArrayList<CaptureMeta> expected1 = new ArrayList<>();
+        CaptureMeta captureMeta = new CaptureMeta();
+        captureMeta.setCapture_id(1);
+        captureMeta.setCapture_meta_key("relpKey1");
+        captureMeta.setCapture_meta_value("relpValue1");
+        CaptureMeta captureMeta2 = new CaptureMeta();
+        captureMeta2.setCapture_id(1);
+        captureMeta2.setCapture_meta_key("relpKey2");
+        captureMeta2.setCapture_meta_value("relpValue2");
+
+        expected1.add(captureMeta);
+        expected1.add(captureMeta2);
+
+        String json1 = gson.toJson(expected1);
+        // Fetching all capture metas
+        HttpGet requestGet1 = new HttpGet("http://localhost:" + port + "/capture/meta?lastId=0&pageSize=1" );
+
+        requestGet1.setHeader("Authorization", "Bearer " + readWriteToken);
+
+        HttpResponse responseGet1 = Assertions.assertDoesNotThrow(() ->  HttpClientBuilder.create().build().execute(requestGet1));
+
+        HttpEntity entityGet1 = responseGet1.getEntity();
+
+        String responseStringGet1 = Assertions.assertDoesNotThrow(() ->  EntityUtils.toString(entityGet1, "UTF-8"));
+
+
+
+
+        // Creating a list of existing capture metas
+        ArrayList<CaptureMeta> expected2 = new ArrayList<>();
+        CaptureMeta captureMeta3 = new CaptureMeta();
+        captureMeta3.setCapture_id(2);
+        captureMeta3.setCapture_meta_key("relpKey1");
+        captureMeta3.setCapture_meta_value("relpValue3");
+
+        expected2.add(captureMeta3);
+
+        String json2 = gson.toJson(expected2);
+        // Fetching all capture metas
+        HttpGet requestGet2 = new HttpGet("http://localhost:" + port + "/capture/meta?lastId=1&pageSize=1" );
+
+        requestGet2.setHeader("Authorization", "Bearer " + readWriteToken);
+
+        HttpResponse responseGet2 = Assertions.assertDoesNotThrow(() ->  HttpClientBuilder.create().build().execute(requestGet2));
+
+        HttpEntity entityGet2 = responseGet2.getEntity();
+
+        String responseStringGet2 = Assertions.assertDoesNotThrow(() ->  EntityUtils.toString(entityGet2, "UTF-8"));
+
+        // Assertions
+        assertThat(
+                responseGet1.getStatusLine().getStatusCode(),
+                equalTo(HttpStatus.SC_OK));
+        assertEquals(json1, responseStringGet1);
+        assertThat(
+                responseGet2.getStatusLine().getStatusCode(),
+                equalTo(HttpStatus.SC_OK));
+        assertEquals(json2, responseStringGet2);
+    }
+
+    @Test
+    @Order(8)
     public void testDeleteCaptureMeta()   {
         HttpDelete delete = new HttpDelete("http://localhost:" + port + "/capture/meta/"+1);
 
@@ -416,7 +556,7 @@ public class CaptureMetaControllerTest extends TestSpringBootInformation{
     }
 
     @Test
-    @Order(7)
+    @Order(9)
     public void testDeleteNonExistentCaptureMeta()   {
         HttpDelete delete = new HttpDelete("http://localhost:" + port + "/capture/meta/"+122);
 

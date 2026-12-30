@@ -154,14 +154,13 @@ public class CaptureMetaController {
     }
 
     @RequestMapping(path = "", method = RequestMethod.GET, produces = "application/json")
-    @Operation(summary = "Fetch all capture metas", description = "Will return empty list if there are no capture metas to fetch")
-    @ApiResponses(value = {
-            @ApiResponse(responseCode = "200", description = "Capture metas fetched",
+    @Operation(summary = "Fetch all capture metas with captures from CAPTURE ID and amount based on pageSize. LastId defaults to 0 returning first 100 rows. PageSize is defaulted in application.properties", description = "Will return empty list if there are no capture metas to fetch")
+    @ApiResponses(value = {@ApiResponse(responseCode = "200", description = "Capture metas fetched",
                     content = {@Content(mediaType = "application/json",
                             schema = @Schema(implementation = CaptureMeta.class))})
     })
-    public List<CaptureMeta> getAllCaptureMetas(@RequestParam(required = false) Integer version){
-        return captureMetaMapper.getAllCaptureMetas(version);
+    public List<CaptureMeta> getAllCaptureMetas(@RequestParam(required = false) Integer version, @RequestParam(defaultValue = "${pagination.pageSize}") Integer pageSize, @RequestParam(defaultValue = "0") Integer lastId) {
+        return captureMetaMapper.getAllCaptureMetas(version, pageSize, lastId);
     }
 
     // Delete

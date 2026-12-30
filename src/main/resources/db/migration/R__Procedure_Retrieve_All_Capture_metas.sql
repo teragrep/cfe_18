@@ -45,7 +45,7 @@
  */
 use cfe_18;
 DELIMITER //
-CREATE OR REPLACE PROCEDURE retrieve_capture_metas(tx_id int)
+CREATE OR REPLACE PROCEDURE retrieve_capture_metas(tx_id int,page_size int, last_id int)
 BEGIN
     DECLARE EXIT HANDLER FOR SQLEXCEPTION
         BEGIN
@@ -63,7 +63,10 @@ BEGIN
                cm.meta_value            as          capture_meta_value
         from  cfe_18.capture_meta for system_time as of transaction @time  cm
             inner join cfe_18.capture_definition for system_time as of transaction @time  cd on cd.id=cm.capture_id
-            inner join cfe_18.capture_meta_key for system_time as of transaction @time  cmk on cm.meta_key_id = cmk.meta_key_id;
+            inner join cfe_18.capture_meta_key for system_time as of transaction @time  cmk on cm.meta_key_id = cmk.meta_key_id
+        JOIN (SELECT cd2.id FROM cfe_18.capture_definition for SYSTEM_TIME as of TRANSACTION @time cd2 where cd2.id>last_id ORDER BY cd2.id LIMIT page_size)
+                 AS page_ids ON cd.id = page_ids.id
+            ORDER BY cd.id;
     COMMIT;
 END;
 //
